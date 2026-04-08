@@ -2,7 +2,7 @@
 EngineAD dataset for training and testing anomaly detection algorithms on engine sensor data. To request access:
 
 1. Fill out [this form](https://forms.office.com/Pages/ResponsePage.aspx?id=cZYxzedSaEqvqfz4-J8J6lA_BBWdcepEgYvoZ7Q3rLFUQzEyV0pHV0tNQUpVUThWU0NXMFZLRlJXVi4u).
-2. After submitting the form, visit the dataset page on [Borealis Dataverse](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/TX13P1) and click the **"Request Access"** button.
+2. After submitting the form, visit the dataset page on [Borealis Dataverse](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/TX13P1), select all the files, and click the **"Request Access"** button.
 
 ## Citation
 
